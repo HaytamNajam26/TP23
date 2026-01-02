@@ -63,7 +63,11 @@ cd gateway
 mvn spring-boot:run
 ```
 
-## 🔍 Vérification et Tests
+## 🔍Capture d'ecran
+<img width="2449" height="1537" alt="Screenshot 2026-01-02 193650" src="https://github.com/user-attachments/assets/36e3bfa8-07f5-4edd-b150-0fabccb9044f" />
+<img width="2485" height="1374" alt="Screenshot 2026-01-02 191811" src="https://github.com/user-attachments/assets/5d0f8c02-17db-4a7d-9489-dd124fa296cb" />
+
+
 
 ### Interface Consul
 Accédez au tableau de bord Consul pour voir l'état de vos services :
